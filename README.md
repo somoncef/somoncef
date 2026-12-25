@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Monsif 👋
+# Hi, I'm Monsif
 
 **Data & Software Engineer · Casablanca, Morocco**
 
@@ -16,19 +16,13 @@ I turn raw data into dashboards, APIs and tools that business teams use every da
 
 ---
 
-## 💼 What I do at ChronoDiali
+## About
 
-I work on data and internal tools for a nationwide e-commerce logistics company:
+I work as a Data & Software Engineer at ChronoDiali, an e-commerce logistics company in Morocco. I like the full path from raw data to something people can use: cleaning it, automating the boring parts, and building the dashboard, API or app on top.
 
-- **Dashboards:** Power BI (DAX) for customer segmentation, and SLA tracking by hub, route and carrier ([case study](https://somoncef.me/blog/ChronoDialiDashboard))
-- **Data:** Python and SQL scripts that extract, clean and check CRM and logistics data
-- **Automation:** internal tools for operations, finance and sales, with 40% fewer manual errors
-- **Client tracker:** a Spring Boot, Next.js and PostgreSQL app that follows key accounts' documents, air waybills and parcels
-- **Integrations:** third-party REST APIs and middleware
+## Projects
 
-## 🚀 Projects
-
-### 🚗 [Car Photo Studio API](https://www.carphotoapi.com) · ongoing
+### [Car Photo Studio API](https://www.carphotoapi.com) · ongoing
 
 Turns a dealer's car photo into a studio listing image: background removal, realistic floor shadow, licence plate blur and window replacement. Eight endpoints, sold on RapidAPI with a free tier.
 
@@ -36,7 +30,7 @@ Turns a dealer's car photo into a studio listing image: background removal, real
 
 `Python` `FastAPI` `PyTorch` `ONNX Runtime` `YOLO` `U-Net` `BiRefNet` `Next.js`
 
-### 💄 [GlamFlow AI](https://app.glamflow.ma) · ongoing
+### [GlamFlow AI](https://app.glamflow.ma) · ongoing
 
 Skin analysis platform and API, built with Othman Sohab. YOLO11 detects skin concerns, ResNet classifies skin type, and an LLM turns the results into advice with matching products. Trained on about 15,000 images (mAP@0.5: 0.89).
 
@@ -44,7 +38,7 @@ Skin analysis platform and API, built with Othman Sohab. YOLO11 detects skin con
 
 `Python` `Flask` `PyTorch` `YOLO11` `ResNet` `LLM` `Next.js`
 
-## 🛠️ Stack
+## Stack
 
 **Data:** `Python` `SQL` `Pandas` `Power BI` `DAX` `PostgreSQL`
 

@@ -1,41 +1,57 @@
 <div align="center">
 
-# Hi, I'm Moncef 👋
+# Hi, I'm Monsif 👋
 
-**Full-Stack Engineer · Casablanca, Morocco**
+**Data & Software Engineer · Casablanca, Morocco**
 
-<a href="https://www.linkedin.com/in/monsif-souri-1b9a2a206/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://instagram.com/so_moncef"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+I turn raw data into dashboards, APIs and tools that business teams use every day.
+
+<a href="https://somoncef.me"><img src="https://img.shields.io/badge/Portfolio-somoncef.me-1E5A3A?style=flat-square" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/monsif-souri/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square" alt="LinkedIn" /></a>
 <a href="mailto:somoncef@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+
+**Open to Python, backend, data and BI roles**
 
 </div>
 
 ---
 
-I build and run the logistics system used nationwide by every hub at **ChronoDiali**, automate work for the operations, finance and sales teams, and ship BI dashboards and data pipelines (Power BI) for decision-makers.
+## 💼 What I do at ChronoDiali
 
-Currently exploring real-time data engineering with Kafka.
+I work on data and internal tools for a nationwide e-commerce logistics company:
+
+- **Dashboards:** Power BI (DAX) for customer segmentation, and SLA tracking by hub, route and carrier ([case study](https://somoncef.me/blog/ChronoDialiDashboard))
+- **Data:** Python and SQL scripts that extract, clean and check CRM and logistics data
+- **Automation:** internal tools for operations, finance and sales, with 40% fewer manual errors
+- **Client tracker:** a Spring Boot, Next.js and PostgreSQL app that follows key accounts' documents, air waybills and parcels
+- **Integrations:** third-party REST APIs and middleware
 
 ## 🚀 Projects
 
-### 🚗 [Car Photo Studio API](https://www.carphotoapi.com)
-AI API that turns a dealer's car photo into a studio listing image: background removal, studio backdrop with a realistic floor shadow, licence plate blur, wheel and plate detection, and interior window replacement. Eight endpoints, sold on RapidAPI with a free tier.
+### 🚗 [Car Photo Studio API](https://www.carphotoapi.com) · ongoing
 
-<a href="https://www.carphotoapi.com"><img src="https://img.shields.io/badge/Website-carphotoapi.com-111111?style=flat-square" alt="Website" /></a>
-<a href="https://rapidapi.com/rabihmadtak-rabihmadtak-default/api/car-photo-studio-api"><img src="https://img.shields.io/badge/RapidAPI-Try%20it-0055DA?style=flat-square&logo=rapid&logoColor=white" alt="RapidAPI" /></a>
+Turns a dealer's car photo into a studio listing image: background removal, realistic floor shadow, licence plate blur and window replacement. Eight endpoints, sold on RapidAPI with a free tier.
 
-`Python` `FastAPI` `PyTorch` `ONNX` `BiRefNet` `YOLO` `U-Net` `Next.js`
+[Website](https://www.carphotoapi.com) · [RapidAPI](https://rapidapi.com/rabihmadtak-rabihmadtak-default/api/car-photo-studio-api) · [How I built it](https://somoncef.me/blog/CarPhotoStudioAPI)
 
-### 💄 [GlamFlow](https://glamflow.ma)
-Moroccan online store built and run end to end, from catalogue to orders.
+`Python` `FastAPI` `PyTorch` `ONNX Runtime` `YOLO` `U-Net` `BiRefNet` `Next.js`
 
-<a href="https://glamflow.ma"><img src="https://img.shields.io/badge/Website-glamflow.ma-111111?style=flat-square" alt="Website" /></a>
+### 💄 [GlamFlow AI](https://app.glamflow.ma) · ongoing
 
-### 📦 ChronoDiali logistics platform
-Nationwide parcel logistics system used by every ChronoDiali hub, plus Power BI dashboards and data pipelines for management.
+Skin analysis platform and API, built with Othman Sohab. YOLO11 detects skin concerns, ResNet classifies skin type, and an LLM turns the results into advice with matching products. Trained on about 15,000 images (mAP@0.5: 0.89).
 
-`Full-stack` `Power BI` `SQL` `Automation`
+[App](https://app.glamflow.ma) · [RapidAPI](https://rapidapi.com/rabihmadtak-rabihmadtak-default/api/skin-analysis-api)
+
+`Python` `Flask` `PyTorch` `YOLO11` `ResNet` `LLM` `Next.js`
 
 ## 🛠️ Stack
 
-`Python` `TypeScript` `React` `Next.js` `FastAPI` `PyTorch` `ONNX Runtime` `SQL` `Power BI` `Kafka` `Docker` `Vercel`
+**Data:** `Python` `SQL` `Pandas` `Power BI` `DAX` `PostgreSQL`
+
+**Backend:** `FastAPI` `Django REST Framework` `Java` `Spring Boot`
+
+**Frontend:** `TypeScript` `React` `Next.js`
+
+**Tools:** `Docker` `Git` `Azure DevOps` `SonarQube` `pytest` `Selenium`
+
+**Learning now:** real-time data engineering with `Kafka`
